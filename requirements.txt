@@ -1,0 +1,4 @@
+# Bibliotecas do notebook modelagem_SiV.ipynb
+# (testado com numpy 2.2 e 2.5 e matplotlib 3.10 e 3.11)
+numpy>=2.0
+matplotlib>=3.8
