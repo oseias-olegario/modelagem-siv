@@ -1,0 +1,10 @@
+# Python e Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Imagens de conferência da extração: reproduzem as figuras dos artigos
+extracao/conferencia_*.png
+
+# PDFs dos artigos usados na extração (direitos das editoras)
+extracao/*.pdf
