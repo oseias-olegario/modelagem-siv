@@ -1,0 +1,9 @@
+# Bibliotecas dos scripts de extração (pasta extracao/)
+# Os scripts da Fig. 2(a) e da Fig. 3(b) de Hepp 2014 também precisam do programa pdftocairo (Poppler).
+numpy>=2.0
+scipy
+pillow
+lxml
+cairosvg
+pymupdf
+matplotlib>=3.8
