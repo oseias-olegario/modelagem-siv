@@ -10,7 +10,7 @@ O código monta o Hamiltoniano efetivo do centro SiV⁻ em diamante (acoplamento
 
 | Arquivo ou pasta | O que é |
 |---|---|
-| `modelagem_SiV.ipynb` | Notebook principal: implementação, validação (25 testes) e Figuras 8 a 12 do TCC. Também confere 39 valores numéricos citados no texto. |
+| `modelagem_SiV.ipynb` | Notebook principal: implementação, validação (25 testes) e Figuras 8 a 12 do TCC. Também confere 38 valores numéricos citados no texto. |
 | `figuras/` | Figuras do TCC geradas pelo código, em PDF (a versão usada no texto) e PNG. |
 | `extracao/` | Scripts que leem dados das figuras dos artigos e os arquivos CSV que eles geram. |
 | `requirements.txt` | Bibliotecas usadas pelo notebook. |
@@ -68,7 +68,6 @@ Os dois primeiros também precisam do programa `pdftocairo`, do pacote Poppler (
 
 - C. Hepp *et al.*, "Electronic structure of the silicon vacancy color center in diamond", *Physical Review Letters* **112**, 036405 (2014). DOI: [10.1103/PhysRevLett.112.036405](https://doi.org/10.1103/PhysRevLett.112.036405). Parâmetros (Tabela I) e dados de comparação (Figs. 2(a) e 3(b)).
 - E. I. Rosenthal *et al.*, "Microwave spin control of a tin-vacancy qubit in diamond", *Physical Review X* **13**, 031022 (2023). DOI: [10.1103/PhysRevX.13.031022](https://doi.org/10.1103/PhysRevX.13.031022). Forma matricial dos termos do Hamiltoniano e expressões analíticas usadas nos testes (Apêndice B).
-- A. Dietrich *et al.*, "Isotopically varying spectral features of silicon-vacancy in diamond", *New Journal of Physics* **16**, 113019 (2014). DOI: [10.1088/1367-2630/16/11/113019](https://doi.org/10.1088/1367-2630/16/11/113019). Deslocamento da ZPL de centros com ²⁹Si.
 - Y. Luo e C. M. Breeding, "Fluorescence produced by optical defects in diamond: measurement, characterization, and challenges", *Gems & Gemology* **49**(2), 82–97 (2013). Espectro do centro N3 (Figura 4 do TCC).
 
 ## Como citar
